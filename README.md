@@ -1,4 +1,4 @@
-# Дни 2.1
+#event-calendar-2.1
 
 Личный недельный календарь для Windows и Android с синхронизацией через Cloudflare Workers и D1.
 
